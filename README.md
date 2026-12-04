@@ -280,10 +280,12 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 ![Uploading image.png…]()
 
+
  
 ## layout of the circuit 
 
-<img width="932" height="851" alt="image" src="https://github.com/user-attachments/assets/d0999cef-c2b6-44d9-8a44-378e6a9d995f" />
+![Uploading image.png…]()
+
 
  
  
