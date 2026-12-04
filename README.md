@@ -278,13 +278,15 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 ## Output  :
 
-![Uploading image.png…]()
+<img width="979" height="1338" alt="image" src="https://github.com/user-attachments/assets/8744263c-5299-4ee6-8fec-7208283f355f" />
+
 
 
  
 ## layout of the circuit 
 
-![Uploading image.png…]()
+<img width="932" height="851" alt="image" src="https://github.com/user-attachments/assets/42299335-c753-47b1-aeb0-3581aa807800" />
+
 
 
  
